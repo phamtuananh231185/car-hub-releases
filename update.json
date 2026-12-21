@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.10",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-10.apk",
-  "sha256": "a7691283d28c4c7f16e282a59e24a19ffef8012b45bd17e86d3675c81261c33e",
-  "notes": "Tự cập nhật chắc hơn: targetSdk 33 (Android 13 cho cài im lặng từ lần 2), nút 'Có bản mới' trên màn hình chính, kiểm tra bản mới mỗi khi về màn hình chính"
+  "versionCode": 13,
+  "versionName": "0.1.13",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-13.apk",
+  "sha256": "2d7d8ee4ea4e95eab65301ea3d035643c37c910876d619269f660a6b92f35dbd",
+  "notes": "Sửa lỗi build: bộ lọc màu bản đồ tối tự viết"
 }
