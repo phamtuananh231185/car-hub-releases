@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.14",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-14.apk",
-  "sha256": "d9af4188f48f3fa37247877ab57f3c327466715f05c0b9be8d3f48add1c44902",
-  "notes": "Màn hình mở đầu logo CNLG Trust & Safe"
+  "versionCode": 16,
+  "versionName": "0.1.16",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-16.apk",
+  "sha256": "cab33f5c2af3d6283b8f5f0b9e07fa8c35d34ddbc3fd4f05b03ac68a642d67ce",
+  "notes": "Hiểu câu 'anh muốn đi đến …'"
 }
