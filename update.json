@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.1.18",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-18.apk",
-  "sha256": "5c5640069dec39741597e61c5ceaab60756ad63a8b0432f517b32a99b26a34b7",
-  "notes": "Nút CNLG POS thay nút Nhạc: mở Văn phòng 3D, nút Doanh số hôm nay, Bán lẻ online"
+  "versionCode": 21,
+  "versionName": "0.1.21",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-21.apk",
+  "sha256": "4a8090a2667764e2eeba4b01b06b690e9c7325e0586b670be519fda6bdc34521",
+  "notes": "Logo thật cho ô Hội kín và CNLG POS"
 }
