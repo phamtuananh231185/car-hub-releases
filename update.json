@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.1.26",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-26.apk",
-  "sha256": "9fc27bf85b0110e81386b3d5e4bbd0274572c8aab63c122ad6b3489a3c4dee97",
-  "notes": "Nút trợ lý mang logo Gemini"
+  "versionCode": 27,
+  "versionName": "0.1.27",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-27.apk",
+  "sha256": "f85559eae412f9c6ee4fcd15cd7db93b826eb474ea70992b6ba2f5547df41bdb",
+  "notes": "Nút trợ lý ghi Google Gemini"
 }
