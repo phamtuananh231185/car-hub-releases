@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.6",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-6.apk",
-  "sha256": "36e2de10a68f230ca810462539a13f1506a96e665d35980beb4e72a3a2599f28",
-  "notes": "Nút Về nhà / Công ty trên màn hình chính, giữ lâu để lưu vị trí hiện tại"
+  "versionCode": 8,
+  "versionName": "0.1.8",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-8.apk",
+  "sha256": "011e935f2f508e05638f86c7c2f4fab4c89f48feb0658fb69fa1457fd4919bdb",
+  "notes": "Cài sẵn công ty Bảo Phong và nhà ông bà ngoại (ngõ 158 Trương Định), thêm nút Ông bà và lệnh giọng nói"
 }
