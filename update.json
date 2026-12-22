@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.1.34",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-34.apk",
-  "sha256": "a59104ae5b415c7b469a7682efab958f7beecc1a8fef8e3efc372f3f2282ed05",
-  "notes": "Nút loa tắt tiếng: ngắt ngay câu đang đọc và câu đang chờ"
+  "versionCode": 35,
+  "versionName": "0.1.35",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-35.apk",
+  "sha256": "1532db97475149c3bb01e3edc24e845c35a6c09fab4dd7a2372f05d7fe65e91d",
+  "notes": "CNLG POS: bỏ Văn phòng 3D (làm box đơ), mở Doanh số hôm nay + nút Đơn online, Đơn hàng, Báo cáo"
 }
