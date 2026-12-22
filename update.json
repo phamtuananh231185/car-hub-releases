@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.1.29",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-29.apk",
-  "sha256": "51fa3969561fe4d6acfd97d2f48c1991ee97a1ba4d861d5273ec258ebcd5e070",
-  "notes": "Dòng trạng thái ghi máy đã trả lời (Gemini + Google / Gemini / Claude)"
+  "versionCode": 30,
+  "versionName": "0.1.30",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-30.apk",
+  "sha256": "3c17f027aba20425d2fc40d3df389b698e200fd6adb5a11ac7b4db4239341ccd",
+  "notes": "Bản đồ véc-tơ MapLibre + OpenFreeMap: bỏ nhà, đường mòn, POI; chữ đứng thẳng; giữ đường chính và ngõ lớn"
 }
