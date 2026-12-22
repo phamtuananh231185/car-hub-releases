@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.1.32",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-32.apk",
-  "sha256": "839a537243fabc7b8cafe0acff0f7fd3bb4dde1b87a456600d5d2efb756bc819",
-  "notes": "Logo 70mai cho ô Cam hành trình; tìm nơi đến thêm Photon khi OSM không thấy"
+  "versionCode": 33,
+  "versionName": "0.1.33",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-33.apk",
+  "sha256": "46bb203950c00f6ad6e30dd8c6e671ec46d4810986d10b71bd08a9345ca2c436",
+  "notes": "Chống kẹt màn hình chính: ghi lỗi, mở launcher gốc khi app lỗi, chế độ an toàn không bản đồ"
 }
