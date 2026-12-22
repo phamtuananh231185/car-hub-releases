@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.1.31",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-31.apk",
-  "sha256": "25dfa849730d7c1f0a032e1853aea800c4c72d2fcb19771fc9cc1652f87e8b53",
-  "notes": "CNLG POS mở toàn màn hình Văn phòng 3D: ẩn menu POS, ẩn thanh hệ thống, nút nổi góc dưới"
+  "versionCode": 32,
+  "versionName": "0.1.32",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-32.apk",
+  "sha256": "839a537243fabc7b8cafe0acff0f7fd3bb4dde1b87a456600d5d2efb756bc819",
+  "notes": "Logo 70mai cho ô Cam hành trình; tìm nơi đến thêm Photon khi OSM không thấy"
 }
