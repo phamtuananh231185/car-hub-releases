@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.1.30",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-30.apk",
-  "sha256": "3c17f027aba20425d2fc40d3df389b698e200fd6adb5a11ac7b4db4239341ccd",
-  "notes": "Bản đồ véc-tơ MapLibre + OpenFreeMap: bỏ nhà, đường mòn, POI; chữ đứng thẳng; giữ đường chính và ngõ lớn"
+  "versionCode": 31,
+  "versionName": "0.1.31",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-31.apk",
+  "sha256": "25dfa849730d7c1f0a032e1853aea800c4c72d2fcb19771fc9cc1652f87e8b53",
+  "notes": "CNLG POS mở toàn màn hình Văn phòng 3D: ẩn menu POS, ẩn thanh hệ thống, nút nổi góc dưới"
 }
