@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.1.38",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-38.apk",
-  "sha256": "9c7a46514c72b5b236966ade09c8b3fc20780a123852db813ccd4657ca3e4199",
-  "notes": "Trợ lý đọc bằng giọng Gemini nữ miền Bắc (dự phòng giọng máy); mã xe Hội kín tự gia hạn mỗi 30 ngày"
+  "versionCode": 39,
+  "versionName": "0.1.39",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-39.apk",
+  "sha256": "6bfb043539280b4cfd25037c459afdda1658dfef97788ca229d001f3ce9a5099",
+  "notes": "Ghi rõ đang đọc giọng Gemini hay giọng máy; Cài đặt: nghe thử và chọn 6 giọng nữ Gemini"
 }
