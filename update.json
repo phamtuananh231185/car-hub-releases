@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.1.37",
-  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-37.apk",
-  "sha256": "ac93d18621a925079ceedc798a8052672d739ef51bd8b93b76fba5ad3f0b239d",
-  "notes": "Dẫn đường: nhận ra rẽ sang đường khác nhanh hơn (35 m, ngược hướng tuyến), tìm tuyến mới theo hướng xe đang chạy, không kéo về tuyến cũ"
+  "versionCode": 38,
+  "versionName": "0.1.38",
+  "apk": "https://raw.githubusercontent.com/phamtuananh231185/car-hub-releases/main/car-hub-38.apk",
+  "sha256": "9c7a46514c72b5b236966ade09c8b3fc20780a123852db813ccd4657ca3e4199",
+  "notes": "Trợ lý đọc bằng giọng Gemini nữ miền Bắc (dự phòng giọng máy); mã xe Hội kín tự gia hạn mỗi 30 ngày"
 }
